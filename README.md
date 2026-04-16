@@ -3,6 +3,7 @@
 A content-based Movie Recommendation System built using the TMDB 5000 Movies Dataset. This project recommends movies similar to a selected movie based on metadata such as genres, keywords, cast, and overview.
 
 ---
+![Movie Recommender UI](images/app_screenshot.png)
 
 ## Features
 
